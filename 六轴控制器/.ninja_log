@@ -1,0 +1,11 @@
+# ninja log v6
+6	138	8152934721546667	Motorclosedloop_autogen/mocs_compilation.cpp	7ffb294584c50300
+6	138	8152934721546667	Motorclosedloop_autogen/timestamp	7ffb294584c50300
+428	3192	8152933406148052	CMakeFiles/Motorclosedloop.dir/main.cpp.obj	5e7b62557245f845
+6	138	8152934721546667	E:/qtprot/Motorclosedloopsixtest/build/Desktop_Qt_5_15_2_MinGW_64_bit-Debug/Motorclosedloop_autogen/timestamp	7ffb294584c50300
+139	3173	8152934722880186	CMakeFiles/Motorclosedloop.dir/widget.cpp.obj	7f560f45b28eec33
+6	138	8152934721546667	E:/qtprot/Motorclosedloopsixtest/build/Desktop_Qt_5_15_2_MinGW_64_bit-Debug/Motorclosedloop_autogen/mocs_compilation.cpp	7ffb294584c50300
+426	3185	8152933406128059	CMakeFiles/Motorclosedloop.dir/Motorclosedloop_autogen/mocs_compilation.cpp.obj	9d9cb9f3a1842b93
+3173	3568	8152934753217717	Motorclosedloop.exe	b1b07f1a0aefa923
+2	19	8152908628527815	CMakeFiles/clean.additional	26ab82f82478fbc9
+19	25	8152908628700512	clean	fa92303e789e5432
